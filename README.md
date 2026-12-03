@@ -1,5 +1,8 @@
 # MG-CLI
 
+> [!IMPORTANT]
+> Archiving this repo because AI workflows has make it not useful for us anymore.
+
 [![NuGet](https://img.shields.io/nuget/v/mg-cli)](https://www.nuget.org/packages/mg-cli)
 
 A .NET 10.0 global tool for managing CI/CD pipelines for Godot game projects — building export presets, versioning, deploying to Steam/itch.io/DigitalOcean, and posting Discord notifications.
